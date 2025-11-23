@@ -1,0 +1,12 @@
+/* src/styles/global.css */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* Optional: make background black behind the card too, so it blends nicely */
+body {
+  background: #000;
+}
